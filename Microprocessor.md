@@ -10,7 +10,7 @@ AREF is the analog reference pin for the A/D converter
 ADC7:6 -
 In the TQFP and QFN/MLF package, ADC7:6 serve as analog inputs to the A/D converter. These pins are powered from the analog supply and serve as 10-bit ADC channels.
 
-**Avcc - must not differ more than +/- 0.3 from Vcc** This is we have to change the voltage range to 0 - 5 V
+**Avcc - must not differ more than +/- 0.3 from Vcc** This is why we have to change the voltage range to 0 - 5 V
  
 Internal reference voltages of nominally 1.1V or AVCC are provided on-chip. The voltage reference may be externally decoupled at the AREF pin by a capacitor for better noise performance
  
